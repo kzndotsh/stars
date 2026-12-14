@@ -266,7 +266,6 @@
 - [sql-server](#sql-server)
 - [sqlite](#sqlite)
 - [stable-diffusion](#stable-diffusion)
-- [static-site-generator](#static-site-generator)
 - [statistics](#statistics)
 - [storybook](#storybook)
 - [support](#support)
@@ -4622,7 +4621,7 @@
 - [callabledev/callable-lipsync](https://github.com/callabledev/callable-lipsync) - A tiny streaming speech-to-face model: FLAME 2023 Open and ARKit output, Python and JavaScript
 - [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) - Removes 20+ patterns of AI slop from any piece of writing.
 - [Arcanum-Sec/arc_pi_taxonomy](https://github.com/Arcanum-Sec/arc_pi_taxonomy) - The Arcanum Prompt Injection Taxonomy
-- [anima-research/eidoverse-worlds](https://github.com/anima-research/eidoverse-worlds) - A shared, persistent world for people and AIs — the networking, persistence, and multi-participant layer over the eidoverse-video toolkit. Two planes: an append-only world log + lossy presence.
+- [anima-research/eidoverse-worlds](https://github.com/anima-research/eidoverse-worlds) - An engine for shared, editable, persistent 3D worlds, for all kinds of minds — the networking, persistence, and multi-participant layer over the eidoverse-video toolkit. Two planes: an append-only wor
 - [multica-ai/multica](https://github.com/multica-ai/multica) - The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
 - [A-M-Berns/Formalized-Agent-Foundations](https://github.com/A-M-Berns/Formalized-Agent-Foundations) - Orchestrated autoformalizations of important papers in agent foundations and theoretical alignment
 - [prolix-oc/Lumiverse](https://github.com/prolix-oc/Lumiverse) - A self-host AI chat frontend with a rich ecosystem and heavy emphasis on optimization, built from the ground up in TypeScript + Bun.
@@ -7369,13 +7368,6 @@
 - [utensils/comfyui-nix](https://github.com/utensils/comfyui-nix) - A slightly opinionated Nix flake for ComfyUI with curated custom nodes. Supports macOS (Apple Silicon) and Linux with CUDA.
 - [Kilvoctu/aiyabot](https://github.com/Kilvoctu/aiyabot) - A neat Discord bot for old Stable Diffusion Web UIs
 - [swyxio/ai-notes](https://github.com/swyxio/ai-notes) - notes for software engineers getting up to speed on new AI developments. Serves as datastore for https://latent.space writing, and product brainstorming, but has cleaned up canonical references under 
-
-## static-site-generator 
-
-- [zensical/zensical](https://github.com/zensical/zensical) - A modern static site generator by the Material for MkDocs team
-- [shuding/nextra](https://github.com/shuding/nextra) - Simple, powerful and flexible site generation framework with everything you love from Next.js.
-- [satnaing/astro-paper](https://github.com/satnaing/astro-paper) - A minimal, accessible and SEO-friendly Astro blog theme.
-- [vercel/next.js](https://github.com/vercel/next.js) - The React Framework
 
 ## statistics 
 
